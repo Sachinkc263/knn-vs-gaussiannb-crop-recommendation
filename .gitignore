@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.env/
+
+# Jupyter Notebook checkpoints
+# .ipynb_checkpoints/ # Uncomment if you want to ignore checkpoint files
+
+# VS Code
+.vscode/
+
+# Models
+# *.pkl    # Uncomment if you want to ignore model files
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
